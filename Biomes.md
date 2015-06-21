@@ -10,7 +10,7 @@ create balanced biome specific ore generation using CoFH Core.
 
 Non-vanilla biomes can be disabled in`/config/biomesoplenty/biomegen.cfg`.  
 Biome weights can be found in `/config/biomesoplenty/biomeweights.cfg`.  
-Biome types were found in [BOPBiomes.java](https://github.com/Glitchfiend/BiomesOPlenty/blob/f9335e9a47447dc5bd370e70f2687d3c521b1e4f/src/main/java/biomesoplenty/common/core/BOPBiomes.java).  
+Biome types were found in [BOPBiomes.java](https://github.com/Glitchfiend/BiomesOPlenty/blob/f9335e9a47447dc5bd370e70f2687d3c521b1e4f/src/main/java/biomesoplenty/common/core/BOPBiomes.java#L377).  
 Most images were found in [this Imgur album](http://imgur.com/a/jDVGa).
 
 ### Overworld Biomes
