@@ -1,5 +1,3 @@
-## Biomes
-
 This page is for collecting biomes, whether they're enabled in the obsidian pack,
 their weight, their "types" (called flags here) and images for helping create
 balanced biome specific ore generation using CoFH Core.
