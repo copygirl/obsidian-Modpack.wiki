@@ -6,8 +6,7 @@ I'll describe two ways of setting up a modded game here. I recommend using the o
 
 - Download and install Minecraft Forge from [here](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html). Grab the latest recommended version for 1.7.10.
 - This will install a new profile into the Vanilla Launcher. Start it, select the new "*Forge*" profile and edit it.
-- Change the the "*Game Directory*" to `...\.minecraft\obsidian\` (or `/` on non-Windows).  
-  Notice the version used is `release 1.7.10-Forge...`. Start the game once to create the folder.
+- Change the the "*Game Directory*" to `...\.minecraft\obsidian\` (or `/` on non-Windows). Notice the version used is `release 1.7.10-Forge...`. Start the game once to create the folder.
 - Now open the folder for the instance, click "*Edit Profile*" and "*Open Game Dir*".
 
 #### MultiMC
