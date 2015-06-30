@@ -18,7 +18,7 @@ I'll describe two ways of setting up a modded game here. I recommend using the o
 
 ### Download the modpack
 
-For our server, we're using a custom tool called [Pack[OP]dater](https://github.com/copygirl/PackOPdater) to handle initial downloading and updating of the modpack. Check the [readme](https://github.com/copygirl/PackOPdater) if you want to know more about it. If you just want the latest full release, you may grab the .zip file from [the website](http://copy.mcft.net/mc/obsidian-modpack/). Otherwise:
+For our server, we're using a custom tool called [Pack[OP]dater](https://github.com/copygirl/PackOPdater) to handle initial downloading and updating of the modpack. Check the [readme](https://github.com/copygirl/PackOPdater#readme) if you want to know more about it. If you just want the latest full release, you may grab the .zip file from [the website](http://copy.mcft.net/mc/obsidian-modpack/). Otherwise:
 
 - Download the latest version of the [Pack[OP]dater](https://github.com/copygirl/PackOPdater/releases), put it into the folder and run it.
 - When asked to enter the "*GitHub Repository*", enter `copygirl/obsidian-Modpack`.
