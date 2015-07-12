@@ -22,6 +22,6 @@ For our server, we're using a custom tool called [Pack[OP]dater](https://github.
 
 - Download the latest version of the [Pack[OP]dater](https://github.com/copygirl/PackOPdater/releases), put it into the folder and run it.
 - When asked to enter the "*GitHub Repository*", enter `copygirl/obsidian-Modpack`.
-- Select branch `server` (not `master`), and optional mods.
+- If you want to play on our server, select branch `server` (not `master`) and any optional mods.
 
-Now, if you want to play on our server, just let me know somehow and I'll whitelist you and send you the information. Note that we're using Mumble and the positional audio enabling mod MumbleLink for communicating on the server. You don't have to use it, but it would be cool! Check [the thread](http://www.minecraftforum.net/forums/x/1272675) for how to set it up properly, and don't miss out on the "*Advanced Mumble Configuration*".
+And if you want to join us on our server, just let me know somehow and I'll whitelist you and send you the information. Note that we're using Mumble and the positional audio enabling mod MumbleLink for communicating on the server. You don't have to use it, but it would be cool! Check [the thread](http://www.minecraftforum.net/forums/x/1272675) for how to set it up properly, and don't miss out on the "*Advanced Mumble Configuration*".
