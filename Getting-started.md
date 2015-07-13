@@ -1,0 +1,13 @@
+Okay, so you think you're all tough and know what to do? Grab a wooden pick, mine some stone, make a stone one, jump into the nearest cave, grab 30 iron and gear up? Hah, think again!
+
+- **Crafting changes:** The first thing you'll notice is that you won't be able to craft any stone tools the regular way. This is where you check *Not Enough Items* for all the ~~aweful~~ *neat* recipe changes. NEI will be your best friend. Oh, stone tools require flint, string and smooth stone? Cool. Note that some in-game documentation (such as Flaxbeard's "Esteemed Innovation" book) may have incorrect recipes in them.
+
+- **Planks and Sticks:** Crafting axes together with logs / planks will result in more planks / sticks than normal. You can also break down some items (fences, ladders, ...) this way. There's also recipes for turning 2 slabs or 1 stair back into whole blocks.
+
+- **Flint:** To get flint, you have to use a *shovel* to break gravel. Breaking it with your hand or anything else will always give back the gravel. The lower the harvest level on the tool, the higher the chance for it to drop flint. Wood starts with a chance of 35%, stone is 20%, iron 5%, diamond 0%. For reference, the default chance to get flint from gravel in Vanilla is 10%.
+
+- **Crafting Station:** Now you know how to make yourself some beautiful stone tools. How about them iron tools and armor? NEI says you need a *Crafting Station*. This' a special crafting table from *BetterStorage* which can require experience for certain recipes. The crafting station requires 8 gold and 4 redstone, how would you get that without an iron pick? Either by using *TNT* (blow up that ore!), going fighting (smelt gold coins and get redstone from lightning creepers) or exploring (find the required items or a pick).
+
+- **Food:** Having difficulties not starving? There's 6 different food groups in this pack: Meat, Fish, Fruit, Shrooms, Veggie Stuff, and Bread'n'Stuff (which includes cookies, cake and pumpkin pie). After eating about two hunger bars worth of food from a single food group, it will start to become less and less filling. For a healthy diet, I recommend having 3 to 4 food sources ready. Fishing is good early on when you don't have carrots or potatoes yet. You may also use rotten flesh as an additional improvised food group.
+
+- **Animals:** There's some minor-ish changes done to animals. They take 4 times as long to grow up and to be bred again (4 in-game days and 1 in-game day respectively). You do get additional experience when doing so however. Other differences include: Chickens only taking twice as long and pigs spawning 2 baby piglets when bred.
