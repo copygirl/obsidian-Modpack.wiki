@@ -1,4 +1,4 @@
-Okay, so you think you're all tough and know what to do? Grab a wooden pick, mine some stone, make a stone one, jump into the nearest cave, grab 30 iron and gear up? Hah, think again!
+Okay, so you think you're all tough and know what to do? Grab a wooden pick, mine some stone, make a stone pick, jump into the nearest cave, grab 30 iron and gear up? Hah, think again!
 
 - **Crafting changes:** The first thing you'll notice is that you won't be able to craft any stone tools the regular way. This is where you check *Not Enough Items* for all the ~~aweful~~ *neat* recipe changes. NEI will be your best friend. Oh, stone tools require flint, string and smooth stone? Cool. Note that some in-game documentation (such as Flaxbeard's "Esteemed Innovation" book) may have incorrect recipes in them.
 
